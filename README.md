@@ -11,6 +11,13 @@ Full-featured hub: tabbed UI (Player / Visuals / Fly / Misc), sliders for WalkSp
 loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploit-scripts/main/Main.lua"))()
 ```
 
+### Unanchor FX (fancy animated physics)
+2000+ line animated playground for unanchored objects: 9 modes (Float, Orbit, Spin, Explode, Magnet, Rain, Dance, Shield, Off), glowing trails, particle bursts, rainbow color cycling, 5 color themes, animated notifications, sliders for every parameter. Keybinds: RightCtrl (UI), K (cycle modes), X (explode), Z (restore).
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploit-scripts/main/UnanchorFX.lua"))()
+```
+
 ### Hub
 Simple draggable GUI hub with Speed, Jump, Fly and Inf Jump toggles.
 
