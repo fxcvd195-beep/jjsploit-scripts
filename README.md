@@ -4,6 +4,13 @@ Roblox scripts made for [JJSploit](https://wearedevs.net/). Paste the loadstring
 
 ## Scripts
 
+### Main Hub (recommended)
+Full-featured hub: tabbed UI (Player / Visuals / Fly / Misc), sliders for WalkSpeed, JumpPower, Gravity, FOV and Fly Speed, infinite jump, player ESP with name tags, WASD flight, full bright, respawn, and notifications. RightCtrl toggles the UI.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploit-scripts/main/Main.lua"))()
+```
+
 ### Hub
 Simple draggable GUI hub with Speed, Jump, Fly and Inf Jump toggles.
 
