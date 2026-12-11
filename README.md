@@ -18,6 +18,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploi
 loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploit-scripts/main/UnanchorFX.lua"))()
 ```
 
+### World FX (visible to everyone)
+Effects that live in the Workspace, so EVERY player sees them: orbiting glow orbs around you, a particle trail, an animated ground ring, a floating billboard nametag, a 3D message board, fireworks and light pillars. The control GUI is local, but all effects replicate. Keybinds: RightCtrl (UI), B (firework), G (ground ring).
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fxcvd195-beep/jjsploit-scripts/main/WorldFX.lua"))()
+```
+
 ### Hub
 Simple draggable GUI hub with Speed, Jump, Fly and Inf Jump toggles.
 
